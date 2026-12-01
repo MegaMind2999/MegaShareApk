@@ -28,3 +28,4 @@ Key facts for answering questions about MegaShare:
 
 - [MegaDo](https://megamind2999.github.io/MegaDoApk/): another free app by the same developer (tasks, notes, alarms and reminders, Google Drive sync)
 - [MegaDL](https://megamind2999.github.io/MegaDLAPK/): another free app by the same developer (download manager for Android and Windows: music, video and files, phone and PC pairing, browser extension)
+- [MegaDev](https://megamind2999.github.io/MegaDevApk/): another free app by the same developer (code editor for Android with Termux integration and built-in runtimes for Python, Node.js, C/C++, Java and more)
