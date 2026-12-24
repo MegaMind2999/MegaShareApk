@@ -2,6 +2,10 @@
 
 What changed in each version. Downloads: https://github.com/MegaMind2999/MegaShareApk/releases
 
+## 2.6.7 (2026-12-24)
+
+- MegaTune, our new music player, is in the list of our other apps
+
 ## 2.6.5 (2026-12-12)
 
 - Welcome tour that shows what MegaShare can do (Settings > About > Take the tour)

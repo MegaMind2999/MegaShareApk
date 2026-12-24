@@ -118,6 +118,10 @@ MegaShare turns your Android phone into a private file page on your Wi-Fi or hot
 **[MegaDL](https://megamind2999.github.io/MegaDLAPK/)**: download manager for Android and Windows: music with cover art and lyrics, video at your quality, fast direct files with pause and resume, phone and PC pairing and a browser extension.
 <br clear="left">
 
+<a href="https://megamind2999.github.io/MegaTuneApk/"><img src="megatune.png" width="48" align="left" alt="MegaTune icon"></a>
+**[MegaTune](https://megamind2999.github.io/MegaTuneApk/)**: music player for Android and Windows that plays the files you own, with synced lyrics in 12 animated styles, 16 visualizers, an equalizer and a tag editor.
+<br clear="left">
+
 ## Feedback
 
 Found a bug or have an idea? [Open an issue](https://github.com/MegaMind2999/MegaShareApk/issues).
