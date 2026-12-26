@@ -2,6 +2,11 @@
 
 What changed in each version. Downloads: https://github.com/MegaMind2999/MegaShareApk/releases
 
+## 2.7.1 (2026-12-27)
+
+- Fixed: on some phones the online link failed with "Trust anchor for certification path not found"
+- Clearer message when something on the network blocks the online link
+
 ## 2.7.0 (2026-12-27)
 
 - Online link: share files with people who aren't on your Wi-Fi. Turn it on, send the link, switch it off to close it. Files always need a PIN
