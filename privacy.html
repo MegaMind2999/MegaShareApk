@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MegaShare Privacy Policy</title>
-<meta name="description" content="How MegaShare handles your files and data: shared only on your local network while you choose, no servers, no ads or tracking.">
+<meta name="description" content="How MegaShare handles your files and data: shared on your local network while you choose, over the internet only if you turn on an online link, no ads or tracking.">
 <link rel="canonical" href="https://megamind2999.github.io/MegaShareApk/privacy.html">
 <link rel="icon" href="icon.png">
 <meta name="theme-color" content="#0b0a16">
@@ -28,20 +28,29 @@
 <header>
   <span class="eyebrow">MegaShare</span>
   <h1>Privacy Policy</h1>
-  <p>Last updated: November 25, 2026</p>
+  <p>Last updated: December 27, 2026</p>
 </header>
 <article>
-<p>MegaShare is an Android app that shares files from your phone with other devices on the same local network, in a browser. It has no accounts, no ads, no analytics and no server of its own. This page explains what data the app handles and where it goes.</p>
+<p>MegaShare is an Android app that shares files from your phone with other devices on the same local network, in a browser, or over the internet if you turn on an online link. It has no accounts, no ads, no analytics and no server of its own. This page explains what data the app handles and where it goes.</p>
 
 <h2>Files you share</h2>
-<p>While sharing is on, MegaShare runs a small web server on your phone. Devices on the same Wi-Fi or hotspot that open its address can see only what you chose to share (picked files, one folder, or your whole storage), and can download or upload only if you allowed it. Files travel directly between your phone and that device on your local network. They are never sent to the developer, to a cloud service or over the internet by MegaShare.</p>
+<p>While sharing is on, MegaShare runs a small web server on your phone. Devices on the same Wi-Fi or hotspot that open its address can see only what you chose to share (picked files, one folder, or your whole storage), and can download or upload only if you allowed it. Files travel directly between your phone and that device on your local network. They go over the internet only while you have an online link turned on (see below), and they are never sent to the developer.</p>
 <p>Sharing stops when you stop it, or by itself after the idle time you set. You can protect the page with a PIN and block any connected device.</p>
+
+<h2>Online links</h2>
+<p>File sharing and watch parties each have an “Online link” switch, for people who aren't on your network. It is off every time you start, and nothing goes through it until you turn it on.</p>
+<p>While it is on, your phone connects to Cloudflare's free tunnel service, which gives you a random web address. Whatever people open, download, upload or type through that address passes through Cloudflare's network on its way to or from your phone. It is encrypted between each visitor and Cloudflare, and between Cloudflare and your phone, but Cloudflare handles the data in between, and it sees the visitors' internet (IP) addresses and yours. MegaShare tells Cloudflare not to keep copies. How Cloudflare treats data is described in <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>. The developer of MegaShare receives none of it.</p>
+<ul>
+  <li><b>Files</b>: the online link always asks for a PIN, and visitors see only what you chose to share.</li>
+  <li><b>Watch party</b>: anyone who has the link can join, unless you turn on the PIN for online guests.</li>
+  <li><b>Closing it</b>: turning the switch off, or stopping sharing or the party, closes the link at once. Next time you get a new address.</li>
+</ul>
 
 <h2>Files you receive</h2>
 <p>Files that others upload to you, or that you download from another phone running MegaShare, are saved in the folder you choose on your device (Download by default).</p>
 
 <h2>Activity and clipboard</h2>
-<p>The Activity screen lists connected devices (their local network address and browser name), transfers and shared clipboard text for your current and last sharing session. This stays on your phone and you can clear it at any time. A text you share (Share › Text) is kept on your phone until you clear it, and only people who open your sharing page see it, while sharing is on.</p>
+<p>The Activity screen lists connected devices (their network address, or internet address for online visitors, and browser name), transfers and shared clipboard text for your current and last sharing session. This stays on your phone and you can clear it at any time. A text you share (Share › Text) is kept on your phone until you clear it, and only people who open your sharing page see it, while sharing is on.</p>
 
 <h2>Permissions</h2>
 <ul>
@@ -56,11 +65,11 @@
 <p>Scanning another phone's QR code uses Google's code scanner from Google Play services; MegaShare itself gets no camera access.</p>
 
 <h2>Watch party</h2>
-<p>When you start a watch party, MegaShare runs a separate local server for the videos and songs you added. Guests on the same Wi-Fi or hotspot can play them, chat and send reactions. Chat messages and guest names stay on your phone and the guests' devices for that party only.</p>
+<p>When you start a watch party, MegaShare runs a separate local server for the videos and songs you added. Guests on the same Wi-Fi or hotspot, and online guests if you turn on an online link, can play them, chat and send reactions. Chat messages and guest names are kept only on your phone and the guests' devices, for that party only.</p>
 <h2>Apps you share, back up or install</h2>
 <p>The Apps tab reads the list of apps installed on your phone (names, versions, icons and their APK files) so you can choose which ones to share or back up. This list never leaves your phone, except the apps you choose to share: while app sharing is on, devices on the same Wi-Fi or hotspot can see and download only those apps. Backups are saved in Download/MegaShare/Apps on your phone. Apps you install with MegaShare go through Android's own installer and confirm screen.</p>
 <h2>App updates</h2>
-<p>Once a day, and when you tap "Check for updates", MegaShare asks GitHub for the latest release of the app and downloads it from GitHub if there is one. No personal data is sent with these requests. This is the only time MegaShare uses the internet.</p>
+<p>Once a day, and when you tap "Check for updates", MegaShare asks GitHub for the latest release of the app and downloads it from GitHub if there is one. No personal data is sent with these requests. Besides this, MegaShare uses the internet only for an online link, while you have one turned on.</p>
 
 <h2>Children</h2>
 <p>MegaShare is a general utility app and is not directed at children under 13.</p>

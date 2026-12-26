@@ -50,7 +50,8 @@ Files go directly between the two devices over the local network, at Wi-Fi speed
 - Separate switches for download, upload, rename/new folder, delete and hidden files, changeable while sharing.
 - Optional PIN for the web page.
 - Live list of connected devices with a Block button; live transfers in the Activity tab.
-- Only devices on the same local network can connect, and only while sharing is on.
+- Only devices on the same local network can connect, and only while sharing is on, unless the owner turns on an online link.
+- Online link (off by default): a random public https address through Cloudflare's free tunnel service for files or a watch party. Files always need a PIN; for a party the PIN is optional. Uploads through it are limited to 100 MB per file. Switching it off closes it at once.
 
 ## Phone to phone (MegaShare on both)
 
@@ -86,7 +87,7 @@ Files go directly between the two devices over the local network, at Wi-Fi speed
 
 ## Privacy
 
-There is no MegaShare server or cloud. Files and apps go straight between devices on the local network, only while sharing, and only what the owner chose. The installed-apps list stays on the phone. The only internet use is the daily update check and download from GitHub; no personal data is sent. Full policy: https://megamind2999.github.io/MegaShareApk/privacy.html
+There is no MegaShare server or cloud. Files and apps go straight between devices on the local network, only while sharing, and only what the owner chose. The installed-apps list stays on the phone. While an online link is on, what visitors open or upload through it passes through Cloudflare. The only other internet use is the daily update check and download from GitHub; no personal data is sent with it. Full policy: https://megamind2999.github.io/MegaShareApk/privacy.html
 
 ## MegaShare compared with Quick Share
 
@@ -110,9 +111,11 @@ Quick Share is a trademark of its owners; MegaShare is independent and not affil
 
 **Can I share a text, link or Wi-Fi password?** Yes. Choose Text under "What to share", paste it and start sharing; visitors copy it from the page with one tap.
 
-**Do I need internet or mobile data?** No. Both devices only need to be on the same Wi-Fi, or one on the other's hotspot.
+**Do I need internet or mobile data?** No. Both devices only need to be on the same Wi-Fi, or one on the other's hotspot. Only the optional online link needs internet.
 
-**Is it safe?** Only devices on the same network can open the page, only while sharing is on, and only what was picked. Add a PIN, block devices, turn off uploads or downloads at any time; sharing stops by itself when idle.
+**Can I share with someone who isn't on my Wi-Fi?** Yes. Turn on "Online link" while sharing files or running a watch party and send the link; it opens in any browser. The speed depends on the phone's upload, and each online party guest gets their own copy of the video.
+
+**Is it safe?** Unless an online link is on, only devices on the same network can open the page, only while sharing is on, and only what was picked. Add a PIN, block devices, turn off uploads or downloads at any time; sharing stops by itself when idle.
 
 **Is there a file size limit?** No. Large videos and whole folders work, and phone-to-phone downloads resume after interruptions.
 

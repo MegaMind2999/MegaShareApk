@@ -21,7 +21,7 @@ Wi-Fi or hotspot · QR code and link · download and upload in any browser · fo
 
 ## What is MegaShare?
 
-MegaShare turns your Android phone into a private file page on your Wi-Fi or hotspot. Pick what to share, show the QR code, and anyone on the same network opens it in their browser on an iPhone, Android, Windows, Mac or Linux device. They can browse, preview and download what you share, or send files and whole folders to you. Nothing to install on their side, and nothing goes through the internet.
+MegaShare turns your Android phone into a private file page on your Wi-Fi or hotspot. Pick what to share, show the QR code, and anyone on the same network opens it in their browser on an iPhone, Android, Windows, Mac or Linux device. They can browse, preview and download what you share, or send files and whole folders to you. Nothing to install on their side, and nothing goes through the internet unless you turn on an online link for someone far away.
 
 **Share a text:** paste an address, a Wi-Fi password, a code or a link. Everyone who scans the QR code sees it on the page and copies it with one tap.
 
@@ -95,7 +95,8 @@ MegaShare turns your Android phone into a private file page on your Wi-Fi or hot
 - Ready for Android 17: asks for local-network access before sharing so other devices can connect
 - Updates itself from GitHub; on Android 12+ later updates install without a prompt, and never while you're sharing
 - Battery friendly: nothing runs when you're not sharing
-- Private: no accounts, ads, analytics or servers; files stay on your local network
+- Online link (optional): share files, always with a PIN, or a watch party with people elsewhere, through a free Cloudflare tunnel; switch it off and the link closes
+- Private: no accounts, ads, analytics or servers; files stay on your local network unless you turn on an online link
 
 ## Install
 

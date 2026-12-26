@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://megamind2999.github.io/MegaShareApk/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <loc>https://megamind2999.github.io/MegaShareApk/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
     <image:image><image:loc>https://megamind2999.github.io/MegaShareApk/icon.png</image:loc><image:title>MegaShare app icon</image:title></image:image>
     <image:image><image:loc>https://megamind2999.github.io/MegaShareApk/screenshots/setup.jpg</image:loc><image:title>MegaShare: pick what to share</image:title></image:image>
     <image:image><image:loc>https://megamind2999.github.io/MegaShareApk/screenshots/live.jpg</image:loc><image:title>MegaShare: QR code and link to share files</image:title></image:image>
@@ -17,6 +17,6 @@
     <image:image><image:loc>https://megamind2999.github.io/MegaShareApk/screenshots/apps-web.jpg</image:loc><image:title>Download shared APKs in any browser</image:title></image:image>
     <image:image><image:loc>https://megamind2999.github.io/MegaShareApk/screenshots/themes.jpg</image:loc><image:title>Themes and accent colors</image:title></image:image>
   </url>
-  <url><loc>https://megamind2999.github.io/MegaShareApk/privacy.html</loc><lastmod>2026-11-25</lastmod><priority>0.3</priority></url>
+  <url><loc>https://megamind2999.github.io/MegaShareApk/privacy.html</loc><lastmod>2026-12-27</lastmod><priority>0.3</priority></url>
   <url><loc>https://megamind2999.github.io/MegaShareApk/terms.html</loc><lastmod>2026-11-06</lastmod><priority>0.3</priority></url>
 </urlset>

@@ -2,6 +2,12 @@
 
 What changed in each version. Downloads: https://github.com/MegaMind2999/MegaShareApk/releases
 
+## 2.7.0 (2026-12-27)
+
+- Online link: share files with people who aren't on your Wi-Fi. Turn it on, send the link, switch it off to close it. Files always need a PIN
+- Watch party online too, with an optional PIN for online guests
+- Open online links in MegaShare as well as in a browser
+
 ## 2.6.7 (2026-12-24)
 
 - MegaTune, our new music player, is in the list of our other apps

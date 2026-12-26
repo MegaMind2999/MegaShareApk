@@ -178,7 +178,15 @@
    "name": "Do I need internet or mobile data?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. Both devices just need to be on the same Wi-Fi, or one of them on the other's hotspot. Files never go over the internet, so no data is used."
+    "text": "No. Both devices just need to be on the same Wi-Fi, or one of them on the other's hotspot, and then files never go over the internet, so no data is used. Only the optional online link, for people who are somewhere else, needs an internet connection."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I share with someone who isn't on my Wi-Fi?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. While sharing files or running a watch party, turn on “Online link” and send the link: it opens in any browser, anywhere. It goes through Cloudflare's free tunnel service, so your phone needs internet, and the speed depends on your upload: in a party, each online guest gets their own copy of the video from your phone. Files always need a PIN; for a party the PIN is up to you. Switch it off and the link closes at once. Cloudflare's free links come with no uptime promise, so on the same Wi-Fi the normal link is faster and more reliable."
    }
   },
   {
@@ -186,7 +194,7 @@
    "name": "Is it safe? Can strangers see my files?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Only devices on the same network can open the page, only while sharing is on, and they only see what you picked. You can add a PIN, see every connected device and block it, turn off uploads or downloads at any time, and sharing stops by itself when nobody uses it."
+    "text": "Unless you turn on an online link, only devices on the same network can open the page, only while sharing is on, and they only see what you picked. You can add a PIN, see every connected device and block it, turn off uploads or downloads at any time, and sharing stops by itself when nobody uses it. An online link for files always asks for a PIN and stops working as soon as you switch it off."
    }
   },
   {
@@ -202,7 +210,7 @@
    "name": "How does the watch party work?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Open the Party tab, add videos, songs or a whole folder and start the party. Friends on the same Wi-Fi or your hotspot scan the QR code and join in their browser, or with MegaShare. Your phone keeps everyone on the same second: when anyone presses play, pauses or jumps ahead, it happens for all. You choose whether everyone can control it or only you, and your phone can just be the remote while friends watch on a laptop or TV browser. The video plays from your phone, so most MP4 and WebM videos and common music files work; some MKV files can't play in a browser."
+    "text": "Open the Party tab, add videos, songs or a whole folder and start the party. Friends on the same Wi-Fi or your hotspot scan the QR code and join in their browser, or with MegaShare. Your phone keeps everyone on the same second: when anyone presses play, pauses or jumps ahead, it happens for all. You choose whether everyone can control it or only you, and your phone can just be the remote while friends watch on a laptop or TV browser. The video plays from your phone, so most MP4 and WebM videos and common music files work; some MKV files can't play in a browser. Friends somewhere else can join through an online link."
    }
   },
   {
@@ -226,7 +234,7 @@
    "name": "Is there a file size limit?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. Large videos and whole folders transfer fine, and downloads between two phones with MegaShare can resume if they're interrupted."
+    "text": "No. Large videos and whole folders transfer fine, and downloads between two phones with MegaShare can resume if they're interrupted. Only files that someone uploads to you through an online link are limited, to 100 MB each."
    }
   },
   {
@@ -348,7 +356,7 @@
   <section id="how" class="center reveal">
     <span class="eyebrow">How it works</span>
     <h2>Three taps, <span class="grad-text">any device</span></h2>
-    <p class="lead">Your phone serves the files itself, straight over your local network. Nothing goes through the internet.</p>
+    <p class="lead">Your phone serves the files itself, straight over your local network. Nothing goes through the internet unless you turn on an online link for someone far away.</p>
   </section>
   <div class="steps">
     <div class="step reveal"><h3>Pick what to share</h3><p>Choose a few files, a folder, the whole storage or just a text, and whether others can download, send you files, or both. Then tap ▶.</p></div>
@@ -416,7 +424,7 @@
           <div class="net"><div class="ico i-orange"><svg viewBox="0 0 24 24"><use href="#i-hotspot"/></svg></div><div><b>Phone hotspot</b><span>Open, or a simple 8-digit password you can keep.</span></div></div>
         </div>
       </div>
-      <div class="feature"><div class="ico i-amber"><svg viewBox="0 0 24 24"><use href="#i-zap"/></svg></div><h3>Fast and local</h3><p>Files travel directly between the two devices at the speed of your Wi-Fi or hotspot. No mobile data is used and nothing is uploaded to a cloud.</p>
+      <div class="feature"><div class="ico i-amber"><svg viewBox="0 0 24 24"><use href="#i-zap"/></svg></div><h3>Fast and local</h3><p>Files travel directly between the two devices at the speed of your Wi-Fi or hotspot. No mobile data is used and nothing is stored in a cloud. Someone isn't nearby? Turn on an online link and send it to them.</p>
         <div class="tags"><span>No internet</span><span>No cable</span><span>No account</span><span>No size limit</span></div></div>
     </div>
   </section>
@@ -443,9 +451,9 @@
   <div class="band reveal">
     <div class="shield"><svg viewBox="0 0 24 24"><use href="#i-shield"/></svg></div>
     <div>
-      <h2>Your files never leave your network</h2>
-      <p>There is no MegaShare server and no cloud. Files go straight from your phone to the other device on your own Wi-Fi or hotspot, only while you're sharing, and only what you chose. No accounts, no ads, no analytics.</p>
-      <ul><li>📶 Local network only</li><li>🔐 Optional PIN</li><li>🚫 No tracking</li><li>⏱️ Auto-stops when idle</li><li>🔋 Nothing runs when off</li></ul>
+      <h2>Your files stay on your network, unless you say so</h2>
+      <p>There is no MegaShare server and nothing is stored in a cloud. Files go straight from your phone to the other device on your own Wi-Fi or hotspot, only while you're sharing, and only what you chose. If you turn on an online link, they pass through Cloudflare to people who have the link and, for files, the PIN, until you switch it off. No accounts, no ads, no analytics.</p>
+      <ul><li>📶 Local by default</li><li>🔐 PIN, always for files online</li><li>🚫 No tracking</li><li>⏱️ Auto-stops when idle</li><li>🔋 Nothing runs when off</li></ul>
     </div>
   </div>
 
@@ -458,13 +466,14 @@
     <details><summary>Does the other person need to install anything?</summary><p>No. They open the link or scan the QR code with their camera and use their normal browser, on any phone, tablet or computer. If they'd like the app too, they can install it from your phone through the “App” QR code.</p></details>
     <details><summary>Does it work with iPhone, Windows and Mac?</summary><p>Yes. Anything with a modern browser works: Safari, Chrome, Edge, Firefox and others. Only the phone that shares needs Android 7.0 or newer.</p></details>
     <details><summary>Can I share a text, a link or a Wi-Fi password?</summary><p>Yes. On the Share tab, choose Text under “What to share”, then paste or type it and start sharing. Whoever opens the link or scans the QR code sees the text at the top of the page with a big Copy button, plus Open link when it is a single web address. Edits on your phone show up on the page within seconds, and the PIN protects it like your files.</p></details>
-    <details><summary>Do I need internet or mobile data?</summary><p>No. Both devices just need to be on the same Wi-Fi, or one of them on the other's hotspot. Files never go over the internet, so no data is used.</p></details>
-    <details><summary>Is it safe? Can strangers see my files?</summary><p>Only devices on the same network can open the page, only while sharing is on, and they only see what you picked. You can add a PIN, see every connected device and block it, turn off uploads or downloads at any time, and sharing stops by itself when nobody uses it.</p></details>
+    <details><summary>Do I need internet or mobile data?</summary><p>No. Both devices just need to be on the same Wi-Fi, or one of them on the other's hotspot, and then files never go over the internet, so no data is used. Only the optional online link, for people who are somewhere else, needs an internet connection.</p></details>
+    <details><summary>Can I share with someone who isn't on my Wi-Fi?</summary><p>Yes. While sharing files or running a watch party, turn on “Online link” and send the link: it opens in any browser, anywhere. It goes through Cloudflare's free tunnel service, so your phone needs internet, and the speed depends on your upload: in a party, each online guest gets their own copy of the video from your phone. Files always need a PIN; for a party the PIN is up to you. Switch it off and the link closes at once. Cloudflare's free links come with no uptime promise, so on the same Wi-Fi the normal link is faster and more reliable.</p></details>
+    <details><summary>Is it safe? Can strangers see my files?</summary><p>Unless you turn on an online link, only devices on the same network can open the page, only while sharing is on, and they only see what you picked. You can add a PIN, see every connected device and block it, turn off uploads or downloads at any time, and sharing stops by itself when nobody uses it. An online link for files always asks for a PIN and stops working as soon as you switch it off.</p></details>
     <details><summary>Can I share without a password on the hotspot?</summary><p>Yes. Android doesn't let apps create an open hotspot by themselves, so the Quick hotspot gets a password, but MegaShare shows a Wi-Fi QR code so nobody types it. For an open network, choose “Phone hotspot” and set Security to “None” in your hotspot settings, or keep a simple 8-digit password.</p></details>
-    <details><summary>How does the watch party work?</summary><p>Open the Party tab, add videos, songs or a whole folder and start the party. Friends on the same Wi-Fi or your hotspot scan the QR code and join in their browser, or with MegaShare. Your phone keeps everyone on the same second: when anyone presses play, pauses or jumps ahead, it happens for all. You choose whether everyone can control it or only you, and your phone can just be the remote while friends watch on a laptop or TV browser. The video plays from your phone, so most MP4 and WebM videos and common music files work; some MKV files can't play in a browser.</p></details>
+    <details><summary>How does the watch party work?</summary><p>Open the Party tab, add videos, songs or a whole folder and start the party. Friends on the same Wi-Fi or your hotspot scan the QR code and join in their browser, or with MegaShare. Your phone keeps everyone on the same second: when anyone presses play, pauses or jumps ahead, it happens for all. You choose whether everyone can control it or only you, and your phone can just be the remote while friends watch on a laptop or TV browser. The video plays from your phone, so most MP4 and WebM videos and common music files work; some MKV files can't play in a browser. Friends somewhere else can join through an online link.</p></details>
     <details><summary>How do I share apps or install split APKs (APKS, XAPK, APKM)?</summary><p>Open the Apps tab, tick the apps and tap Share. Friends on the same Wi-Fi or your hotspot scan the QR code: in a browser they download each app as an APK (split apps as one APKS file), and with MegaShare they install them straight from your phone. To install a file, tap “Pick an app file” in Files &amp; backups, or open an .apk, .apks, .xapk or .apkm file with MegaShare. Split apps install in one step with only the parts your phone needs, like SAI.</p></details>
     <details><summary>Can I back up my apps?</summary><p>Yes. In the Apps tab, tap ⋮ next to an app and choose Back up, or tick several and tap the save button. Apps are saved to Download/MegaShare/Apps as .apk, or .apks for split apps, and you can install them again from there at any time. App data (logins, game progress) isn't included, only the app itself.</p></details>
-    <details><summary>Is there a file size limit?</summary><p>No. Large videos and whole folders transfer fine, and downloads between two phones with MegaShare can resume if they're interrupted.</p></details>
+    <details><summary>Is there a file size limit?</summary><p>No. Large videos and whole folders transfer fine, and downloads between two phones with MegaShare can resume if they're interrupted. Only files that someone uploads to you through an online link are limited, to 100 MB each.</p></details>
     <details><summary>How do I install it, and how do updates work?</summary><p>Download <a href="https://github.com/MegaMind2999/MegaShareApk/releases/latest/download/MegaShare.apk">MegaShare.apk</a> on your Android phone and open it. If Android asks, allow installing apps from your browser or file manager. MegaShare checks for new versions once a day and can install them by itself (silently on Android 12+), and never while you're sharing.</p></details>
     <details><summary>Why isn't it on Google Play?</summary><p>MegaShare is published directly as an APK on this site and its GitHub releases page.</p></details>
   </div>
