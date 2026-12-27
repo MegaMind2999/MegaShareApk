@@ -2,6 +2,10 @@
 
 What changed in each version. Downloads: https://github.com/MegaMind2999/MegaShareApk/releases
 
+## 2.7.2 (2026-12-27)
+
+- MegaDL's new logo in the list of our other apps
+
 ## 2.7.1 (2026-12-27)
 
 - Fixed: on some phones the online link failed with "Trust anchor for certification path not found"
